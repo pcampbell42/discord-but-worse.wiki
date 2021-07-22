@@ -1,6 +1,6 @@
 Welcome to the discord_but_worse wiki!
 
-QWE
+[[Discord but Worse]]
 
 + [[mvp list]]
 + [[database schema]]
