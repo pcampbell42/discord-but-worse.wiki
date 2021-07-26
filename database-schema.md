@@ -42,7 +42,8 @@
 |-------------|-----------|--------------------------------|
 | `id`          | integer   | not null, primary key          |
 | `body`        | string    | not null                       |
-| `messageable`  | reference | not null, indexed, polymorphic |
+| `author_id`   | integer   | not null, indexed, foreign key |
+| `messageable` | reference | not null, indexed, polymorphic |
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
 
