@@ -22,46 +22,75 @@
                         id: 1,
                         name: "123 server :)",
                         image: "url",
-                        owner_id: 1
+                        ownerId: 1,
                     },
                     2: {
                         id: 2,
                         name: "hey im mvp",
                         image: "url",
-                        owner_id: 2
+                        ownerId: 2
                     },
                     3: {
                         id: 3,
                         name: "SoloQueue",
                         image: "url",
-                        owner_id: 1
+                        ownerId: 1
                     }
                 },
 		textChannels: {
                     1: {
                         id: 1,
                         name: "only channel",
-                        server_id: 1,
+                        serverId: 1,
                     },
                     2: {
                         id: 2,
                         name: "raiding",
-                        server_id: 3,
+                        serverId: 3,
                     },
                     3: {
                         id: 3,
                         name: "arena",
-                        server_id: 3,
+                        serverId: 3,
                     },
                     4: {
                         id: 4,
                         name: "talbadar's strategem",
-                        server_id: 2,
+                        serverId: 2,
                     }
                 },
 		messages: {
+                    1: {
+                        id: 1,
+                        body: "123 only message",
+                        authorId: 1,
+                        messageableType: "channel",
+                        messageableId: 1
+                    },
+                    2: {
+                        id: 2,
+                        body: "yo",
+                        authorId: 2,
+                        messageableType: "conversation",
+                        messageableId: 1
+                    },
                 },
 		memberships: {
+                    1: {
+                        id: 1,
+                        userId: 1
+                        serverId: 2,
+                    },
+                    2: {
+                        id: 2,
+                        userId: 2,
+                        serverId: 1,
+                    },
+                    3: {
+                        id: 3,
+                        userId: 2,
+                        serverId: 3,
+                    },
                 },
 		conversations: {
                 }
