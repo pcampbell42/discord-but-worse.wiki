@@ -42,9 +42,12 @@
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
 | body        | string    | not null                       |
-| server_id   | integer   | not null, indexed, foreign key |
+| messageable  | reference | not null, indexed, polymorphic |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
+
++ index on `[messageable_id, messageable_type], `unique: true`
++ `messageable` can be a text channel or a conversation
 
 
 ## `memberships`
