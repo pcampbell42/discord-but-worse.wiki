@@ -28,11 +28,11 @@
 ## `text channels`
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
-| id          | integer   | not null, primary key          |
-| name        | string    | not null, indexed              |
-| server_id   | integer   | not null, indexed, foreign key |
-| created_at  | datetime  | not null                       |
-| updated_at  | datetime  | not null                       |
+| `id`          | integer   | not null, primary key          |
+| `name`        | string    | not null, indexed              |
+| `server_id`   | integer   | not null, indexed, foreign key |
+| `created_at`  | datetime  | not null                       |
+| `updated_at`  | datetime  | not null                       |
 
 + index on `[name, server_id]`, `unique: true`
 
@@ -40,11 +40,11 @@
 ## `messages`
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
-| id          | integer   | not null, primary key          |
-| body        | string    | not null                       |
-| messageable  | reference | not null, indexed, polymorphic |
-| created_at  | datetime  | not null                       |
-| updated_at  | datetime  | not null                       |
+| `id`          | integer   | not null, primary key          |
+| `body`        | string    | not null                       |
+| `messageable`  | reference | not null, indexed, polymorphic |
+| `created_at`  | datetime  | not null                       |
+| `updated_at`  | datetime  | not null                       |
 
 + index on `[messageable_id, messageable_type]`, `unique: true`
 + `messageable` can be a text channel or a conversation
