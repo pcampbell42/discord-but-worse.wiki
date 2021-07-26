@@ -46,7 +46,7 @@
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
-+ index on `[messageable_id, messageable_type], `unique: true`
++ index on `[messageable_id, messageable_type]`, `unique: true`
 + `messageable` can be a text channel or a conversation
 
 
