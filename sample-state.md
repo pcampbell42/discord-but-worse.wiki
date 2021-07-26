@@ -41,22 +41,22 @@
                     1: {
                         id: 1,
                         name: "only channel",
-                        serverId: 1,
+                        serverId: 1
                     },
                     2: {
                         id: 2,
                         name: "raiding",
-                        serverId: 3,
+                        serverId: 3
                     },
                     3: {
                         id: 3,
                         name: "arena",
-                        serverId: 3,
+                        serverId: 3
                     },
                     4: {
                         id: 4,
                         name: "talbadar's strategem",
-                        serverId: 2,
+                        serverId: 2
                     }
                 },
 		messages: {
@@ -78,18 +78,18 @@
 		memberships: {
                     1: {
                         id: 1,
-                        userId: 1
-                        serverId: 2,
+                        userId: 1,
+                        serverId: 2
                     },
                     2: {
                         id: 2,
                         userId: 2,
-                        serverId: 1,
+                        serverId: 1
                     },
                     3: {
                         id: 3,
                         userId: 2,
-                        serverId: 3,
+                        serverId: 3
                     },
                 },
 		conversations: {
