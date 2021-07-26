@@ -64,7 +64,7 @@
                         id: 1,
                         body: "123 only message",
                         authorId: 1,
-                        messageableType: "channel",
+                        messageableType: "textChannel",
                         messageableId: 1
                     },
                     2: {
@@ -93,6 +93,11 @@
                     },
                 },
 		conversations: {
+                    1: {
+                        id: 1,
+                        user1Id: 1,
+                        user2Id: 2
+                    }
                 }
 	},
 	session: {
