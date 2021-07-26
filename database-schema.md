@@ -34,7 +34,7 @@
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
-+ index on `[name, server_id]', 'unique: true'
++ index on `[name, server_id]`, `unique: true`
 
 
 ## `messages`
@@ -70,5 +70,5 @@
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
-+ index on `[user1_id, user2_id], `unique: true`
++ index on `[user1_id, user2_id]`, `unique: true`
 + joins table
