@@ -11,6 +11,9 @@
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
++ index on `[username, username_id]`, `unique: true`
+
+
 ## `servers`
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
@@ -21,6 +24,7 @@
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
 
+
 ## `text channels`
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
@@ -29,6 +33,19 @@
 | server_id   | integer   | not null, indexed, foreign key |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
+
++ index on `[name, server_id]', 'unique: true'
+
+
+## `messages`
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not null, primary key          |
+| body        | string    | not null                       |
+| server_id   | integer   | not null, indexed, foreign key |
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |
+
 
 ## `memberships`
 | column name | data type | details                        |
@@ -40,6 +57,10 @@
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
 
++ index on `[user_id, server_id]`, `unique: true`
++ joins table
+
+
 ## `conversations`
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
@@ -48,3 +69,6 @@
 | user2_id    | integer   | not null, indexed, foreign key |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
+
++ index on `[user1_id, user2_id], `unique: true`
++ joins table
