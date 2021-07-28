@@ -4,7 +4,6 @@
 # API Endpoints:
 ### `users`
 + `POST /api/users` - sign up
-+ `DELETE /api/users/:id` - delete a user
  
 ### `session`
 + `POST /api/session` - login
