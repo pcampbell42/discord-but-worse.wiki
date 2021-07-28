@@ -1,1 +1,7 @@
-qwe
++ `/`
++ `/login`
+   + `LoginForm`
++ `/signup`
+   + `SignupForm`
++ `/text_channel`
+   + ``
