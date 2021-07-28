@@ -24,6 +24,8 @@
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
 
++ `users` will have many `servers`, and `servers` will belong to a `user`
+
 
 ## `text channels`
 | column name | data type | details                        |
@@ -35,6 +37,7 @@
 | `updated_at`  | datetime  | not null                       |
 
 + index on `[name, server_id]`, `unique: true`
++ `servers` will have many `text_channels`, and `text_channels` will belong to a `server`
 
 
 ## `messages`
@@ -49,6 +52,8 @@
 
 + index on `[messageable_id, messageable_type]`, `unique: true`
 + `messageable` can be a text channel or a conversation
++ `conversations` and `text_channels` will have many `messages`, and `messages` will belong to either a `conversation` or a `text_channel`
++ `users` will have many `messages`, and `messages` will belong to a `user`
 
 
 ## `memberships`
@@ -62,7 +67,7 @@
 | `updated_at`  | datetime  | not null                       |
 
 + index on `[user_id, server_id]`, `unique: true`
-+ joins table
++ joins table connecting `users` and `servers`
 
 
 ## `conversations`
@@ -75,4 +80,4 @@
 | updated_at  | datetime  | not null                       |
 
 + index on `[user1_id, user2_id]`, `unique: true`
-+ joins table
++ joins table connecting two `users`
