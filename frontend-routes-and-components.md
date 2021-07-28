@@ -12,6 +12,7 @@
    + `NavBar`
 + `/app/home`
    + `ConversationsSidebar`
+
 + `/app/home/conversations/:conversation_id`
    + `Conversation`
 + `/app/servers/:server_id`
