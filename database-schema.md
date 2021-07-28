@@ -24,7 +24,7 @@
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
 
-+ `users` will have many `servers`, and `servers` will belong to a `user`
++ `owner_id` will point to `users` - each `server` will belong to a `user`
 
 
 ## `text channels`
@@ -37,7 +37,7 @@
 | `updated_at`  | datetime  | not null                       |
 
 + index on `[name, server_id]`, `unique: true`
-+ `servers` will have many `text_channels`, and `text_channels` will belong to a `server`
++ `server_id` will point to `servers` - each `text_channel` will belong to a `server`
 
 
 ## `messages`
@@ -52,8 +52,8 @@
 
 + index on `[messageable_id, messageable_type]`, `unique: true`
 + `messageable` can be a text channel or a conversation
-+ `conversations` and `text_channels` will have many `messages`, and `messages` will belong to either a `conversation` or a `text_channel`
-+ `users` will have many `messages`, and `messages` will belong to a `user`
++ `messageable_id` will point to either `conversations` or `text_channels` - each `message` will belong to either a `conversation` or a `text_channel`
++ `author_id` will point to `users` - each `message` will belong to a `user`
 
 
 ## `memberships`
