@@ -3,7 +3,6 @@
 
 # API Endpoints:
 ### `users`
-+ `GET /api/users/:id` - gets a user's info
 + `POST /api/users` - sign up
 + `DELETE /api/users/:id` - delete a user
  
