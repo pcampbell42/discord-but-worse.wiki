@@ -28,7 +28,7 @@
 
 ### `memberships`
 + `POST /api/memberships` - create a membership when joining a server (note: sends back membership info AND basic server info to store)
-+ `DELETE /api/memberships/:id` - delete a membership when leaving a server
++ `DELETE /api/memberships/:id` - delete a membership when leaving a server (note: sends back server id to remove from state?)
 
 ### `conversations`
 + `GET /api/conversations/:id` - get a conversations info + all messages for that convo
