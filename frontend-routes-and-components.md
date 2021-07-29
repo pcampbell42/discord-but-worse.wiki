@@ -10,7 +10,7 @@
 + `/app`
    + `ServersSidebar`
    + `NavBar`
-+`/app/home`
++ `/app/home`
    + `ConversationsSidebar`
 + `/app/home/conversations/:conversation_id`
    + `Conversation`
