@@ -3,6 +3,7 @@
 
 # API Endpoints:
 ### `users`
++ `GET /api/users/:id` - get servers, memberships, conversations, other users in these conversations for a specified user (current user)
 + `POST /api/users` - sign up
  
 ### `session`
@@ -10,11 +11,13 @@
 + `DELETE /api/session` - logout
 
 ### `servers`
++ `GET /api/servers/:id` - get info for a server + all memberships / users + all text channels in that server
 + `POST /api/servers` - create a server
 + `PATCH /api/servers/:id` - update a server (name, image)
 + `DELETE /api/servers/:id` - delete a server
 
 ### `text_channels`
++ `GET /api/text_channels/:id` - get a text_channel's info + all messages for that channel
 + `POST /api/text_channels` - create a text channel
 + `DELETE /api/text_channels/:id` - delete a text channel
 
@@ -24,7 +27,9 @@
 + `DELETE /api/messages/:id` - delete a message
 
 ### `memberships`
-+
++ `POST /api/memberships` - create a membership when joining a server
++ `DELETE /api/memberships/:id` - delete a membership when leaving a server
 
 ### `conversations`
-+
++ `GET /api/conversations/:id` - get a conversations info + all messages for that convo
++ `POST /api/conversations` - create a new conversation
