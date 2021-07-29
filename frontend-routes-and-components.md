@@ -9,9 +9,10 @@
 ## Inside App
 + `/app`
    + `ServersSidebar`
-   + `ConversationsSidebar`
    + `NavBar`
-+ `/app/conversations/:conversation_id`
++`/app/home`
+   + `ConversationsSidebar`
++ `/app/home/conversations/:conversation_id`
    + `Conversation`
 + `/app/servers/:server_id`
    + `Server`
