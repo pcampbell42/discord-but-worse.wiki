@@ -2,9 +2,9 @@
 + `/`
    + `Splash`
 + `/login`
-   + `LoginForm`
+   + `SessionForm`
 + `/signup`
-   + `SignupForm`
+   + `SessionForm`
 
 ## Inside App
 + `/app`
