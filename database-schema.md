@@ -13,6 +13,7 @@
 
 + index on `[username, username_id]`, `unique: true`
 + has many `conversations`
++ has many `messaged_users` through `conversations`
 + has many `memberships`
 + has many `joined_servers` through `memberships`
 + has many `owned_servers`
@@ -24,7 +25,6 @@
 |-------------|-----------|--------------------------------|
 | `id`          | integer   | not null, primary key          |
 | `name`        | string    | not null, indexed, unique      |
-| `image`       | string    | not null, default              |
 | `owner_id`    | integer   | not null, indexed, foreign key |
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
@@ -75,7 +75,6 @@
 | `id`          | integer   | not null, primary key          |
 | `user_id`     | integer   | not null, indexed, foreign key |
 | `server_id`   | integer   | not null, indexed, foreign key |
-| `custom_name` | string    |                                |
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
 
@@ -95,5 +94,5 @@
 
 + index on `[user1_id, user2_id]`, `unique: true`
 + joins table connecting two `users`
-+ belongs to two `users`
++ belongs to `user1` and `user2`
 + has many `messages`
