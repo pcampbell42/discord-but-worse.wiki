@@ -3,7 +3,7 @@
 
 # API Endpoints:
 ### `users`
-+ `GET /api/users/:id` - get servers, memberships, conversations, other users in these conversations for a specified user (current user)
++ `GET /api/users/:id` - get servers, conversations, other users in these conversations for a specified user (current user)
 + `POST /api/users` - sign up
  
 ### `session`
@@ -11,6 +11,7 @@
 + `DELETE /api/session` - logout
 
 ### `servers`
++ `GET /api/servers` - get all servers to display on home page
 + `GET /api/servers/:id` - get info for a server + all memberships / users + all text channels in that server
 + `POST /api/servers` - create a server
 + `PATCH /api/servers/:id` - update a server (name, image)
