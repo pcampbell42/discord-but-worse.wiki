@@ -12,6 +12,11 @@
 | `updated_at`      | datetime  | not null                  |
 
 + index on `[username, username_id]`, `unique: true`
++ has many `conversations`
++ has many `memberships`
++ has many `joined_servers` through `memberships`
++ has many `owned_servers`
++ has many `messages`
 
 
 ## `servers`
@@ -25,9 +30,13 @@
 | `updated_at`  | datetime  | not null                       |
 
 + `owner_id` will point to `users` - each `server` will belong to a `user`
++ belongs to an `owner`
++ has many `text_channels`
++ has many `memberships`
++ has many `members` through `memberships`
 
 
-## `text channels`
+## `text_channels`
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | `id`          | integer   | not null, primary key          |
@@ -38,6 +47,8 @@
 
 + index on `[name, server_id]`, `unique: true`
 + `server_id` will point to `servers` - each `text_channel` will belong to a `server`
++ belongs to a `server`
++ has many `messages`
 
 
 ## `messages`
@@ -54,6 +65,8 @@
 + `messageable` can be a text channel or a conversation
 + `messageable_id` will point to either `conversations` or `text_channels` - each `message` will belong to either a `conversation` or a `text_channel`
 + `author_id` will point to `users` - each `message` will belong to a `user`
++ belongs to a `text_channel` or a `conversation`
++ belongs to an `author`
 
 
 ## `memberships`
@@ -68,6 +81,7 @@
 
 + index on `[user_id, server_id]`, `unique: true`
 + joins table connecting `users` and `servers`
++ belongs to a `user` and a `server`
 
 
 ## `conversations`
@@ -81,3 +95,5 @@
 
 + index on `[user1_id, user2_id]`, `unique: true`
 + joins table connecting two `users`
++ belongs to two `users`
++ has many `messages`
