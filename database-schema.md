@@ -25,6 +25,7 @@
 |-------------|-----------|--------------------------------|
 | `id`          | integer   | not null, primary key          |
 | `name`        | string    | not null, indexed, unique      |
+| `avatar`      | string    | not null, default              |
 | `owner_id`    | integer   | not null, indexed, foreign key |
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
