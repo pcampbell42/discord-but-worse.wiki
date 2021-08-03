@@ -58,11 +58,10 @@
 | `id`          | integer   | not null, primary key          |
 | `body`        | string    | not null                       |
 | `author_id`   | integer   | not null, indexed, foreign key |
-| `messageable` | reference | not null, indexed, polymorphic |
+| `messageable` | reference | not null, polymorphic |
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
 
-+ index on `[messageable_id, messageable_type]`, `unique: true`
 + `messageable` can be a text channel or a conversation
 + `messageable_id` will point to either `conversations` or `text_channels` - each `message` will belong to either a `conversation` or a `text_channel`
 + `author_id` will point to `users` - each `message` will belong to a `user`
