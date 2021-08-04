@@ -24,7 +24,7 @@
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | `id`          | integer   | not null, primary key          |
-| `name`        | string    | not null, indexed, unique      |
+| `name`        | string    | not null, indexed     |
 | `avatar`      | string    | not null, default              |
 | `owner_id`    | integer   | not null, indexed, foreign key |
 | `created_at`  | datetime  | not null                       |
