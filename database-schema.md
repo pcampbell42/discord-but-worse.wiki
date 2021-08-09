@@ -46,7 +46,6 @@
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
 
-+ index on `[name, server_id]`, `unique: true`
 + `server_id` will point to `servers` - each `text_channel` will belong to a `server`
 + belongs to a `server`
 + has many `messages`
