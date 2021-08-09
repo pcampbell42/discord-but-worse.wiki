@@ -62,9 +62,9 @@
 | `updated_at`  | datetime  | not null                       |
 
 + `messageable` can be a text channel or a conversation
-+ `messageable_id` will point to either `conversations` or `text_channels` - each `message` will belong to either a `conversation` or a `text_channel`
++ `messageable_id` will point to either `direct_messages` or `text_channels` - each `message` will belong to either a `conversation` or a `text_channel`
 + `author_id` will point to `users` - each `message` will belong to a `user`
-+ belongs to a `text_channel` or a `conversation`
++ belongs to a `text_channel` or a `direct_message`
 + belongs to an `author`
 
 
@@ -82,7 +82,7 @@
 + belongs to a `user` and a `server`
 
 
-## `conversations`
+## `direct_message`
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
