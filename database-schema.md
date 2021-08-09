@@ -82,7 +82,7 @@
 + belongs to a `user` and a `server`
 
 
-## `direct_message`
+## `direct_messages`
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
